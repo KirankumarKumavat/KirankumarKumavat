@@ -95,11 +95,9 @@
 
 ### 📂 Open-source & personal projects
 
-- 🎁 [**GiftShoppingApp**](https://github.com/KirankumarKumavat/GiftShoppingApp): React Native gift shopping app with payments, barcode scanning and email/mobile OTP login
-- 🛒 [**emarketplace**](https://github.com/KirankumarKumavat/emarketplace): full-stack e-commerce marketplace built with React and Redux
-- 💊 [**VibCare**](https://github.com/KirankumarKumavat/VibCare): pharmaceutical app: UI, API work and graph integration
-- 🏅 [**GiftClubApp**](https://github.com/KirankumarKumavat/GiftClubApp): rewards and points app
-- ⚛️ [**reduxProject**](https://github.com/KirankumarKumavat/reduxProject): Redux task project with API integration
+- 💼 [**kiran-portfolio**](https://github.com/KirankumarKumavat/kiran-portfolio): my developer portfolio built with React 19, Material UI and Framer Motion
+- 🛒 [**emarketplace**](https://github.com/KirankumarKumavat/emarketplace): e-commerce storefront with React + Redux: product listing, category filters, product details and cart
+- ⚛️ [**reduxProject**](https://github.com/KirankumarKumavat/reduxProject): React Native starter with Redux, Redux-Saga, Redux-Persist and React Navigation
 
 ---
 
